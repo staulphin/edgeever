@@ -1203,6 +1203,10 @@ export const de = {
     }
   },
   "notebookTree": {
+    "copyId": "Notizbuch-ID kopieren",
+    "copyIdAfterSync": "Zum Kopieren der Notizbuch-ID synchronisieren",
+    "idCopied": "Notizbuch-ID kopiert: {{id}}",
+    "idCopyFailed": "Notizbuch-ID konnte nicht kopiert werden.",
     "dragNotebook": "Notizbuch „{{name}}“ verschieben",
     "expandCollapse": "Ausklappen/Einklappen",
     "collapse": "{{name}} einklappen",
@@ -1470,6 +1474,7 @@ export const de = {
       "edit": "Farben bearbeiten",
       "import": "Importieren",
       "export": "Exportieren",
+      "exportManifest": "Design-Paket exportieren",
       "reset": "Standard wiederherstellen",
       "name": "Designname",
       "background": "Hintergrund",
@@ -1586,6 +1591,10 @@ export const de = {
       "version": "Version",
       "source": "Quelle",
       "installedAt": "Installiert",
+      "downloads": "Downloads",
+      "updatedAt": "Aktualisiert",
+      "author": "Autor",
+      "category": "Kategorie",
       "networkHosts": "Deklarierte Websites (Legacy-Metadaten)"
     },
     "updates": {
@@ -1607,6 +1616,7 @@ export const de = {
     "panel": "Plugin-Panel",
     "panelDescription": "Diese Oberfläche wird von einem aktivierten, vertrauenswürdigen Plugin bereitgestellt.",
     "sources": {
+      "official": "Offiziell",
       "verified": "Verifiziert",
       "community": "Community",
       "github": "GitHub-Sideload",
@@ -1630,8 +1640,24 @@ export const de = {
       "submissionRepository": "URL des einzureichenden GitHub-Repositorys",
       "precheck": "Vorabprüfung",
       "precheckRunning": "Vorabprüfung läuft…",
-      "precheckPassed": "Vorabprüfung bestanden. Fügen Sie plugins/{{id}}.json im Community-Repository hinzu, unter Verwendung derselben Repository-URL und Plugin-ID.",
-      "openSubmission": "Einreichungsanleitung öffnen"
+      "precheckPassed": "Vorabprüfung bestanden. Ergänzen Sie licenseSpdx und sourceRevision in plugins/{{id}}.json und öffnen Sie einen Pull Request.",
+      "openSubmission": "Pull Request auf GitHub erstellen",
+      "searchPlaceholder": "Plugins durchsuchen…",
+      "installedOnly": "Nur installierte",
+      "count": "{{count}} Plugins angezeigt",
+      "noMatches": "Keine passenden Plugins gefunden.",
+      "installed": "Installiert",
+      "official": "Offiziell",
+      "installFromUrl": "Über URL installieren",
+      "downloadsCount": "{{count}} Downloads",
+      "updatedRelative": "Aktualisiert {{time}}",
+      "updatedJustNow": "Gerade aktualisiert",
+      "sortLabel": "Plugins sortieren",
+      "sort": {
+        "default": "Standard",
+        "downloads": "Meiste Downloads",
+        "updated": "Zuletzt aktualisiert"
+      }
     },
     "toolbar": {
       "open": "Plugins",
